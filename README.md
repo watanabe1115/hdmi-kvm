@@ -20,8 +20,15 @@ HDMI キャプチャボードと CH9329（シリアル → USB キーボード/�
 | CH9329 モジュール | みんなのラボ MR-CH9329EMU-USB（CH340 + CH9329、COM ポートは自動検出） |
 | キャプチャボード | MS2130 系 UVC キャプチャ（`USB3.0 capture`, VID 345F） |
 | 手元の PC | Windows 10 2004 以降 / Windows 11（x64・ARM64） |
+| .NET | [.NET Desktop Runtime](https://dotnet.microsoft.com/download/dotnet/10.0) 10 以降（PC の CPU に合わせて x64 / Arm64 版） |
 
 CH340 のドライバが入っていない場合は WCH 公式の `CH341SER.EXE` を入れてください（ARM64 対応）。
+
+.NET Desktop Runtime は winget でも入れられます。
+
+```bash
+winget install Microsoft.DotNet.DesktopRuntime.10
+```
 
 ## 使い方
 
@@ -46,7 +53,7 @@ JIS 固有のキー（半角/全角、変換、無変換、カタカナひらが
 dotnet build
 ```
 
-配布用の 1 ファイル exe（.NET ランタイム同梱）:
+配布用の 1 ファイル exe（.NET ランタイムは同梱しない。約 25MB）:
 
 ```bash
 dotnet publish src/Ch9329Kvm -c Release -r win-arm64 -o artifacts/win-arm64

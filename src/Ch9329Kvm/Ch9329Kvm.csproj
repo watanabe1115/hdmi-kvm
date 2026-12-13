@@ -15,12 +15,13 @@
     <RuntimeIdentifiers>win-arm64;win-x64</RuntimeIdentifiers>
   </PropertyGroup>
 
-  <!-- dotnet publish で 1 ファイルの exe（.NET ランタイム同梱）にする -->
+  <!-- dotnet publish で 1 ファイルの exe にする。.NET ランタイムは同梱せず、
+       実行する PC の .NET Desktop Runtime（10 以降）を使う -->
   <PropertyGroup Condition="'$(Configuration)' == 'Release'">
-    <SelfContained>true</SelfContained>
+    <SelfContained>false</SelfContained>
     <PublishSingleFile>true</PublishSingleFile>
     <IncludeNativeLibrariesForSelfExtract>true</IncludeNativeLibrariesForSelfExtract>
-    <EnableCompressionInSingleFile>true</EnableCompressionInSingleFile>
+    <RollForward>Major</RollForward>
     <DebugType>none</DebugType>
   </PropertyGroup>
 
