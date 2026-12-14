@@ -10,8 +10,12 @@
     <UseWPF>true</UseWPF>
     <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
     <ApplicationManifest>app.manifest</ApplicationManifest>
-    <AssemblyName>CH9329Kvm</AssemblyName>
-    <RootNamespace>Ch9329Kvm</RootNamespace>
+    <AssemblyName>HdmiKvm</AssemblyName>
+    <RootNamespace>HdmiKvm</RootNamespace>
+    <!-- スタートメニューやタスクマネージャーに出る名前（exe のファイルの説明・製品名） -->
+    <AssemblyTitle>HDMI KVM</AssemblyTitle>
+    <Product>HDMI KVM</Product>
+    <Version>1.0.0</Version>
     <RuntimeIdentifiers>win-arm64;win-x64</RuntimeIdentifiers>
   </PropertyGroup>
 

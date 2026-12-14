@@ -1,7 +1,7 @@
-﻿<Window x:Class="Ch9329Kvm.MainWindow"
+﻿<Window x:Class="HdmiKvm.MainWindow"
         xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
         xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
-        Title="CH9329 KVM" Width="1280" Height="760" Background="#202225"
+        Title="HDMI KVM" Width="1280" Height="760" Background="#202225"
         WindowStartupLocation="CenterScreen">
     <DockPanel>
         <Border DockPanel.Dock="Top" Background="#2b2d31" Padding="6,4">

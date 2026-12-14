@@ -1,6 +1,6 @@
 using System.IO;
 
-namespace Ch9329Kvm.Device;
+namespace HdmiKvm.Device;
 
 /// <summary>
 /// CH9329 への送信を 1 本のスレッドにまとめる。

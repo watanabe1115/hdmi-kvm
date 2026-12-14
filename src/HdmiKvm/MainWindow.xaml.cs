@@ -4,11 +4,11 @@ using System.Windows.Input;
 using System.Windows.Media;
 using System.Windows.Media.Imaging;
 using System.Windows.Threading;
-using Ch9329Kvm.Device;
-using Ch9329Kvm.Input;
-using Ch9329Kvm.Video;
+using HdmiKvm.Device;
+using HdmiKvm.Input;
+using HdmiKvm.Video;
 
-namespace Ch9329Kvm;
+namespace HdmiKvm;
 
 public partial class MainWindow : Window
 {

@@ -5,7 +5,7 @@ using Windows.Media.Capture;
 using Windows.Media.Capture.Frames;
 using Windows.Media.MediaProperties;
 
-namespace Ch9329Kvm.Video;
+namespace HdmiKvm.Video;
 
 /// <summary>
 /// キャプチャボードの映像を Windows MediaCapture で取り込み、最新フレーム（BGRA）を保持する。

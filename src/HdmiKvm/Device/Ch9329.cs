@@ -3,7 +3,7 @@ using System.IO;
 using System.IO.Ports;
 using Microsoft.Win32;
 
-namespace Ch9329Kvm.Device;
+namespace HdmiKvm.Device;
 
 /// <summary>CH9329（シリアル → USB キーボード/マウス）のプロトコル実装。スレッドセーフではない。</summary>
 public sealed class Ch9329 : IDisposable

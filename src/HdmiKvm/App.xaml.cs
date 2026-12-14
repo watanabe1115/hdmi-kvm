@@ -2,7 +2,7 @@
 using System.Data;
 using System.Windows;
 
-namespace Ch9329Kvm;
+namespace HdmiKvm;
 
 /// <summary>
 /// Interaction logic for App.xaml

@@ -2,7 +2,7 @@ using System.ComponentModel;
 using System.Diagnostics;
 using System.Runtime.InteropServices;
 
-namespace Ch9329Kvm.Input;
+namespace HdmiKvm.Input;
 
 /// <summary>
 /// 低レベルキーボードフック。<see cref="IsCapturing"/> の間は全キーを横取りして手元の Windows に渡さない

@@ -1,4 +1,4 @@
-namespace Ch9329Kvm.Input;
+namespace HdmiKvm.Input;
 
 /// <summary>
 /// 手元キーボードの物理キー（スキャンコード）→ USB HID usage ID。

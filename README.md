@@ -1,7 +1,7 @@
-# ch9329-kvm
+# HDMI KVM
 
 HDMI キャプチャボードと CH9329（シリアル → USB キーボード/マウス変換）を使って、
-別の PC を手元の Windows から操作する KVM アプリです。
+別の PC の画面を手元の Windows に映し、そのまま操作する KVM アプリです。
 
 ```
 [手元の PC] ──USB── キャプチャボード ──HDMI── [相手の PC]
@@ -32,7 +32,7 @@ winget install Microsoft.DotNet.DesktopRuntime.10
 
 ## 使い方
 
-1. `CH9329Kvm.exe` をダブルクリックして起動します。
+1. `HdmiKvm.exe` をダブルクリックして起動します。
 2. 右上に `COM3 接続中 / 映像: 1920x1080 60fps` のように表示されれば準備完了です。
 3. 映像の上でマウスを動かす・クリック・ホイール → 相手 PC に送られます。
 4. ウィンドウが前面にある間に押したキー → 相手 PC に送られます（`キー取り込み中` と表示）。
@@ -56,12 +56,14 @@ dotnet build
 配布用の 1 ファイル exe（.NET ランタイムは同梱しない。約 25MB）:
 
 ```bash
-dotnet publish src/Ch9329Kvm -c Release -r win-arm64 -o artifacts/win-arm64
+dotnet publish src/HdmiKvm -c Release -r win-arm64 -o artifacts/win-arm64
 ```
 
 x64 の PC 向けは `-r win-x64` にします。
 
 ## 構成
+
+ソースは `src/HdmiKvm/` にあります。
 
 | ファイル | 役割 |
 |---|---|
